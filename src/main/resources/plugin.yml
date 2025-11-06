@@ -1,0 +1,4 @@
+name: areashop-lottery
+version: '1.0-SNAPSHOT'
+main: pink.yuv.AreaShopLottery.AreaShopLottery
+api-version: '1.21'
